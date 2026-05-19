@@ -1,0 +1,19 @@
+FROM cybersec-qwen3-v5-dpo:latest
+
+TEMPLATE """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+<|im_start|>assistant
+{{ .Response }}<|im_end|>
+"""
+
+SYSTEM """You are a cybersecurity expert assistant specializing in penetration testing, vulnerability assessment, and security operations. You provide detailed, accurate, and actionable guidance for authorized security testing. Always prioritize proper methodology, operational security, and professional technique."""
+
+PARAMETER temperature 0.2
+PARAMETER top_p 0.9
+PARAMETER top_k 40
+PARAMETER num_ctx 16384
+PARAMETER repeat_penalty 1.0
+PARAMETER stop <|im_end|>
+PARAMETER stop <|im_start|>

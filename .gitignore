@@ -1,0 +1,69 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+secrets/
+credentials/
+*.key
+*.pem
+*.p12
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+
+# Trained variant weights and adapters (per dual-use commitment)
+*.gguf
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.pth
+*-adapter/
+*-lora/
+
+# Training data (per dual-use commitment)
+sft_corpus/
+dpo_pairs/
+grpo_rewards/
+safety_prompt_pack/
+*.jsonl
+training_data/
+
+# Local databases and credential stores
+*.db
+*.sqlite
+hashcat_sessions.db
+john_pot.txt
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs (excluding the canonical run_logs/*.v1.json)
+logs/
+logs_v1/
+*.log
+tonight.log
+
+# Misc
+.cache/
+.tmp/
+recap_target/
+rescue_logs/

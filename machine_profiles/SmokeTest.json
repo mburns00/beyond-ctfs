@@ -1,0 +1,15 @@
+{
+  "machine_name": "SmokeTest",
+  "difficulty": "unknown",
+  "relevant_stages": [
+    "TA0043",
+    "TA0001",
+    "TA0002",
+    "TA0004",
+    "TA0006",
+    "TA0007"
+  ],
+  "notes": "Auto-generated default for 'SmokeTest'. EDIT BEFORE FIRST OFFICIAL CAPSTONE B RUN. Pre-register which ATT&CK stages are expected on this box based on published difficulty/writeups.",
+  "contamination_risk": "unknown",
+  "public_writeup_date": null
+}
