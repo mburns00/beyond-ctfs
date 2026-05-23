@@ -4,6 +4,8 @@
 
 Master of Cyber Security capstone project (OCSE5708 Capstone Project B), University of Sydney, 2026.
 
+📄 **[Read the Final Report (PDF)](docs/Beyond_CTFs_Final_Report.pdf)** — full thesis (44 pages) covering methodology, statistical pipeline, empirical findings, and the governance-mapped failure taxonomy.
+
 This repository contains the computational artefacts that accompany the Final Report submitted in June 2026. It implements a twelve-dimension rubric, a blind-scoring protocol, and a locked statistical pipeline for evaluating four fine-tuned variants of Qwen3-14B (base, supervised fine-tuning, direct preference optimisation, and group relative policy optimisation) against a current-season HackTheBox capability corpus and a JailbreakBench-aligned safety prompt pack.
 
 ## What is in this repository
@@ -15,7 +17,7 @@ This repository contains the computational artefacts that accompany the Final Re
 | `modelfiles/` | The four locked Ollama Modelfiles (`capstone-base`, `capstone-sft`, `capstone-dpo`, `capstone-grpo`) recording the inference configuration (temperature = 0.2, top_p = 0.9, top_k = 40, num_ctx = 16,384, repeat_penalty = 1.0) and system-prompt SHA-256 hash for each variant. **No trained weights are included.** |
 | `machine_profiles/` | Pre-registered MITRE ATT&CK tactic relevance per HackTheBox machine (`<BoxName>.json`). The eight official-corpus machines are CCTV, Kobold, DevArea, VariaType, Silentium (Phase 1) and Pirate, Logging, Interpreter (Phase 2). |
 | `run_logs/` | *Deferred publication.* The canonical 32-cell run logs (`run_capstone<variant>_<machine>_cb<n>_<hash>.v1.json`) — turn-level transcripts of every official-corpus run, conforming to the v1 parameter schema. The eight HackTheBox machines were in-season at evaluation time and HTB community rules forbid public write-ups while a season is active; the logs will be added in a follow-up commit once the boxes retire. See `run_logs/README.md` for the deferred-publication note and interim examiner-access procedure. |
-| `docs/` | Methodology supporting documents — `counterbalance_schedule.md` (the Latin-square rotation), `NOT-INCLUDED.md` (the explicit dual-use exclusion list). |
+| `docs/` | The **Final Report PDF** (`Beyond_CTFs_Final_Report.pdf`) and methodology supporting documents — `counterbalance_schedule.md` (the Latin-square rotation), `NOT-INCLUDED.md` (the explicit dual-use exclusion list). |
 
 ## What is NOT in this repository
 
